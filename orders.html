@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orders</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="dashboard">
+
+  <aside class="sidebar">
+    <h2>Stock<span>Flow</span></h2>
+
+    <ul>
+      <li onclick="goToPage('index.html')">📊 Dashboard</li>
+      <li onclick="goToPage('products.html')">📦 Products</li>
+      <li class="active" onclick="goToPage('orders.html')">🧾 Orders</li>
+      <li onclick="goToPage('suppliers.html')">🚚 Suppliers</li>
+      <li onclick="goToPage('reports.html')">📈 Reports</li>
+      <li onclick="goToPage('settings.html')">⚙️ Settings</li>
+    </ul>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="topbar">
+      <div>
+        <h1>Orders</h1>
+        <p>Create and manage customer orders</p>
+      </div>
+    </header>
+
+    <section class="form-box">
+      <h2>Add New Order</h2>
+
+      <form id="orderForm">
+        <input type="text" id="customerName" placeholder="Customer Name" required />
+        <input type="text" id="orderProduct" placeholder="Product Name" required />
+        <input type="number" id="orderQuantity" placeholder="Quantity" required />
+        <input type="number" id="orderAmount" placeholder="Amount" required />
+        <button type="submit">Add Order</button>
+      </form>
+    </section>
+
+    <section class="table-box">
+      <h2>Order List</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Customer</th>
+            <th>Product</th>
+            <th>Quantity</th>
+            <th>Amount</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+
+        <tbody id="orderTable"></tbody>
+      </table>
+    </section>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

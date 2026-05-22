@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reports</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="dashboard">
+
+  <aside class="sidebar">
+    <h2>Stock<span>Flow</span></h2>
+
+    <ul>
+      <li onclick="goToPage('index.html')">📊 Dashboard</li>
+      <li onclick="goToPage('products.html')">📦 Products</li>
+      <li onclick="goToPage('orders.html')">🧾 Orders</li>
+      <li onclick="goToPage('suppliers.html')">🚚 Suppliers</li>
+      <li class="active" onclick="goToPage('reports.html')">📈 Reports</li>
+      <li onclick="goToPage('settings.html')">⚙️ Settings</li>
+    </ul>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="topbar">
+      <div>
+        <h1>Reports</h1>
+        <p>Inventory, sales and supplier summary</p>
+      </div>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Total Products</h3>
+        <h2 id="reportProducts">0</h2>
+        <p>Available product records</p>
+      </div>
+
+      <div class="card">
+        <h3>Total Orders</h3>
+        <h2 id="reportOrders">0</h2>
+        <p>Customer order records</p>
+      </div>
+
+      <div class="card">
+        <h3>Total Suppliers</h3>
+        <h2 id="reportSuppliers">0</h2>
+        <p>Supplier records</p>
+      </div>
+
+      <div class="card success">
+        <h3>Total Sales</h3>
+        <h2 id="reportSales">₹0</h2>
+        <p>From all orders</p>
+      </div>
+    </section>
+
+    <section class="table-box">
+      <h2>Business Summary</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Report Type</th>
+            <th>Value</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Inventory Status</td>
+            <td id="inventoryStatus">0 Products</td>
+            <td><span class="status in-stock">Active</span></td>
+          </tr>
+
+          <tr>
+            <td>Order Performance</td>
+            <td id="orderStatus">0 Orders</td>
+            <td><span class="status in-stock">Running</span></td>
+          </tr>
+
+          <tr>
+            <td>Supplier Network</td>
+            <td id="supplierStatus">0 Suppliers</td>
+            <td><span class="status low-stock">Growing</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suppliers</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="dashboard">
+
+  <aside class="sidebar">
+    <h2>Stock<span>Flow</span></h2>
+
+    <ul>
+      <li onclick="goToPage('index.html')">📊 Dashboard</li>
+      <li onclick="goToPage('products.html')">📦 Products</li>
+      <li onclick="goToPage('orders.html')">🧾 Orders</li>
+      <li class="active" onclick="goToPage('suppliers.html')">🚚 Suppliers</li>
+      <li onclick="goToPage('reports.html')">📈 Reports</li>
+      <li onclick="goToPage('settings.html')">⚙️ Settings</li>
+    </ul>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="topbar">
+      <div>
+        <h1>Suppliers</h1>
+        <p>Add and manage supplier records</p>
+      </div>
+    </header>
+
+    <section class="form-box">
+      <h2>Add New Supplier</h2>
+
+      <form id="supplierForm">
+        <input type="text" id="supplierName" placeholder="Supplier Name" required />
+        <input type="text" id="supplierCompany" placeholder="Company Name" required />
+        <input type="text" id="supplierPhone" placeholder="Phone Number" required />
+        <input type="text" id="supplierProduct" placeholder="Product Supplied" required />
+        <button type="submit">Add Supplier</button>
+      </form>
+    </section>
+
+    <section class="table-box">
+      <h2>Supplier List</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Company</th>
+            <th>Phone</th>
+            <th>Product</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+
+        <tbody id="supplierTable"></tbody>
+      </table>
+    </section>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
